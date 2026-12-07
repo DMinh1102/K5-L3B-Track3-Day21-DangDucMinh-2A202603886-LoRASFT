@@ -4,9 +4,8 @@ Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUB
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| 1 | Đặng Đức Minh (trưởng nhóm) | 2A202603886 | tất cả | chưa |
+
 
 Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
 
